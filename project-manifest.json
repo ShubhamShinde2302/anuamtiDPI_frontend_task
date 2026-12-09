@@ -1,0 +1,29 @@
+{
+  "project": "AnumatiDPI Frontend Task",
+  "generated_files": [
+    "README.md",
+    "docs/implementation-notes.md",
+    "docs/recording-checklist.md",
+    "index.html",
+    "mobile/App.js",
+    "mobile/app.json",
+    "mobile/package.json",
+    "package.json",
+    "src/App.jsx",
+    "src/data.js",
+    "src/main.jsx",
+    "src/styles.css",
+    "vite.config.js"
+  ],
+  "web_stack": [
+    "React 18",
+    "Vite",
+    "lucide-react",
+    "CSS"
+  ],
+  "mobile_stack": [
+    "React Native",
+    "Expo"
+  ],
+  "backend": "None - mock data as specified"
+}
